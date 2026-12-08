@@ -1,17 +1,7 @@
-{
+ {
     "name": "mph-test",
     "version": "1.0.0",
-    "lockfileVersion": 3,
-    "requires": true,
-    "packages": {
-      "": {
-        "name": "mph-test",
-        "version": "1.0.0",
-        "dependencies": {
-          "flatted": "3.3.3"
-        }
-        "resolved": "https://registry.npmjs.org/flatted/-/flatted-3.3.3.tgz",
-        "license": "ISC"
-      }
+    "dependencies": {
+      "flatted": "3.3.3"
     }
   }
